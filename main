@@ -1,0 +1,8 @@
+"""
+    Главный файл. Здесь запускается приложение
+"""
+import gui.ui as window
+
+if __name__ == "__main__":
+    app = window.App()
+    app.mainloop()
